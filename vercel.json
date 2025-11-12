@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "dist/youverify-module.min.js", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/dist/youverify-module.min.js" }
+  ]
+}

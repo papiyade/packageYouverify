@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test Youverify Module</title>
+
+  <!-- SDK officiel Youverify -->
+  <script src="https://cdn.jsdelivr.net/npm/youverify-web-sdk/dist/index.js"></script>
+
+  <!-- Ton module local (depuis le dossier dist) -->
+  <script src="../dist/youverify-module.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 { color: #046B8A; }
+    button {
+      margin: 10px;
+      padding: 12px 24px;
+      border: none;
+      background: #046B8A;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #0586ad;
+    }
+  </style>
+</head>
+<body>
+  <h1>Test KYC / KYB Youverify</h1>
+
+  <button onclick="YouverifyModule.start('particulier', { firstName: 'John', lastName: 'Doe', email: 'john@example.com' })">
+    Compte Particulier (KYC)
+  </button>
+
+  <button onclick="YouverifyModule.start('entreprise', { firstName: 'Entreprise', lastName: 'SARL', email: 'contact@entreprise.com' })">
+    Compte Entreprise (KYB)
+  </button>
+
+  <p>Ouvre la console (F12) pour voir les logs.</p>
+</body>
+</html>
